@@ -264,9 +264,13 @@ strong {
 }
 
 /* ===== HERO SECTION ===== */
+
+
 .hero {
-    background: linear-gradient(135deg, rgba(212, 175, 55, 0.9), rgba(139, 157, 131, 0.8)),
-                url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1600') center/cover no-repeat;
+    background:
+        linear-gradient(180deg, rgba(0, 0, 0, 0.30) 0%, rgba(0, 0, 0, 0.50) 100%),
+        linear-gradient(135deg, rgba(212, 175, 55, 0.20), rgba(139, 157, 131, 0.10)),
+        url('../images/mareme_rouge.jpeg') center 30% / cover no-repeat;
     min-height: 90vh;
     display: flex;
     align-items: center;
@@ -274,6 +278,23 @@ strong {
     text-align: center;
     color: var(--white);
     position: relative;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    color: var(--white);
+    margin-bottom: var(--spacing-md);
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+.hero-subtitle,
+.hero-content>p {
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero-location {
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(6px);
 }
 
 .hero-content {
